@@ -96,6 +96,7 @@ Manuals, Guides, and where to Buy
 - [Beacon](https://docs.beacon3d.com/) Probe - [Beacon Store](https://beacon3d.com/store/)
 - [BLTouch](https://www.antclabs.com/bltouch) - they sell officially on [Amazon](https://amzn.to/3vC5ZDW) and Ebay
 - [Cartographer](https://docs.cartographer3d.com/)
+- [Eddy](https://github.com/bigtreetech/Eddy) - [Amazon](https://amzn.to/3BPVKyE)
 - [Euclid Probe](https://github.com/nionio6915/Euclid_Probe)
 - [Klicky-Probe](https://github.com/jlas1/Klicky-Probe) - dockable probe
 - ["Tap"](https://github.com/dtjager/3D-Printing-Resources/blob/main/docs/mods.md#tap) Probe Variants
@@ -138,6 +139,7 @@ Manuals, Guides, and where to Buy
 #### Toolhead Boards
 - [Esoterical's CANBUS Guide](https://canbus.esoterical.online/) - Great guide on how canbus works and setup, many examples
 - [EBB 2209 CAN RP2040](https://github.com/bigtreetech/docs/blob/master/docs/EBB%202209%20CAN%20RP2040.md) - [Amazon](https://amzn.to/3Q1HCa3) - [Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20SB2209%20CAN%20(RP2040)/sample-bigtreetech-ebb-sb-rp2040-canbus-v1.0.cfg)
+- [EBB 2209 USB](https://github.com/bigtreetech/EBB/tree/master/EBB_SB2209_USB) - usb version of 2209 CANBUS
 - [EBB 2240 2209 CAN](https://github.com/bigtreetech/docs/blob/master/docs/EBB%202240%202209%20CAN.md) - [Amazon](https://amzn.to/3vB6BJZ) - [Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20SB2240_2209%20CAN/sample-bigtreetech-ebb-sb-canbus-v1.0.cfg)
 - [EBB 36 CAN](https://github.com/bigtreetech/docs/blob/master/docs/EBB%2036%20CAN.md) - [Amazon](https://amzn.to/3TCk8Ji) - [V1.0 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.0%20(STM32F072)/sample-bigtreetech-ebb-canbus-v1.0.cfg) - [V1.1 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.1.cfg) - [V1.2 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.2.cfg)
 - [EBB 42 CAN](https://github.com/bigtreetech/docs/blob/master/docs/EBB%2042%20CAN.md) - [Amazon](https://amzn.to/3PFFAvY) - [V1.0 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.0%20(STM32F072)/sample-bigtreetech-ebb-canbus-v1.0.cfg) - [V1.1 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.1.cfg) - [V1.2 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.2.cfg)
