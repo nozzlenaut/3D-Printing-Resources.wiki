@@ -60,6 +60,7 @@ Manuals, Guides, and where to Buy
 - Moonraker [Docs](https://moonraker.readthedocs.io/en/latest/) - includes integrations for WLED, MQTT, Buttons, etc.
 - [Fluidd UI](https://docs.fluidd.xyz/) / [FluiddPi](https://github.com/fluidd-core/FluiddPI)
 - [RatOS](https://os.ratrig.com/docs/introduction/)- Preconfigured Klipper setup for RatRig Printers (and a few others)
+- [Danger Klipper](https://github.com/DangerKlippers/danger-klipper) - fork of Klipper with some [default](https://dangerklipper.io/Danger_Features.html) changes for more advanced users
 
 #### Mainboards <sup>(slowly adding some configs)</sup>
 - [Fysect Cheetah V3](https://github.com/FYSETC/Cheetah_V3.0)
