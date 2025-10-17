@@ -1,4 +1,5 @@
-Some Printer Mod's
+---
+Title: Some Printer Mod's
 ---
 #### Chamber Filters
 - [BentoBox](https://www.printables.com/model/272525-bentobox-v20-carbon-filter-for-bambu-lab-x1c-enclo)
@@ -19,6 +20,12 @@ Some Printer Mod's
 - [RatRig IDEX](https://lab.ratrig.com/vc31_idex/) - multiple toolheads for multiple materials
 - [Enraged Rabbit Carrot Feeder](https://github.com/EtteGit/EnragedRabbitProject) - multimaterial, single toolhead
 - FrankenVoron - [IDEX](https://github.com/FrankenVoron/IDEX) / [TRIDEX](https://github.com/FrankenVoron/Tridex)
+- [Pico MMU](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU) - up to 4 filament lanes
+- [TradRack](https://github.com/Annex-Engineering/TradRack) - number of lanes based on size
+- [Happy Hare](https://github.com/moggieuk/Happy-Hare) Filament Control for MMU
+- [BoxTurtle](https://github.com/ArmoredTurtle/BoxTurtle/blob/main/README.md)
+- [BMCU](https://wiki.yuekai.fr/BMCU) - AMS alternative for Bambulab A/P Series printers. X series is currently non functional. (10/1/25)
+- [NightOwl](https://github.com/mjonuschat/NightOwl) - Dual filament changing
 
 #### LED's
 - Configure with [Klipper](https://www.klipper3d.org/Config_Reference.html#leds) - [LED Effect](https://github.com/julianschill/klipper-led_effect/tree/master)
