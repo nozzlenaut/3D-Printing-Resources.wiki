@@ -1,5 +1,11 @@
-Manuals, Guides, and where to Buy
 ---
+Title: Manuals, Guides, and where to Buy
+---
+#### CAD
+- [TinkerCad](https://www.tinkercad.com/) - very basic, good place to learn some basics and design approaches
+- [Fusion360](https://www.autodesk.com/products/fusion-360/personal) - free for personal use, features limited on free tier
+- [Onshape](https://www.onshape.com/en/) - web based. free tier involves all models being public.
+  
 #### Camera Setup
 - In [Fluidd](https://docs.fluidd.xyz/features/cameras) - supports most USB webcams (may require [crowsnest](https://docs.fluidd.xyz/features/cameras#crowsnest-support))
 - In [Mainsail](https://docs.mainsail.xyz/overview/settings/webcams) - supports most USB webcams (may require [crowsnest](https://crowsnest.mainsail.xyz/))
@@ -18,6 +24,7 @@ Manuals, Guides, and where to Buy
 - [TFT35 SPI](https://github.com/bigtreetech/docs/blob/master/docs/TFT35%20SPI.md) - [Amazon](https://amzn.to/49d7yG4)
 - [TFT35](https://github.com/bigtreetech/docs/blob/master/docs/TFT35.md)
 - [TFT43-DIP](https://github.com/bigtreetech/docs/blob/master/docs/TFT43-DIP.md)
+- [TFT50](https://github.com/bigtreetech/BIGTREETECH-TouchScreenHardware/tree/master/BTT%20Pi%20TFT50%20V2.0%20Github) - [Amazon](https://amzn.to/43jhuxL)
 
 #### Extruders
 - Annex-Engineering - Sherpa [Mini](https://github.com/Annex-Engineering/Sherpa_Mini-Extruder)/[Micro](https://github.com/Annex-Engineering/Sherpa_Micro-Extruder)
@@ -60,7 +67,6 @@ Manuals, Guides, and where to Buy
 - Moonraker [Docs](https://moonraker.readthedocs.io/en/latest/) - includes integrations for WLED, MQTT, Buttons, etc.
 - [Fluidd UI](https://docs.fluidd.xyz/) / [FluiddPi](https://github.com/fluidd-core/FluiddPI)
 - [RatOS](https://os.ratrig.com/docs/introduction/)- Preconfigured Klipper setup for RatRig Printers (and a few others)
-- [Danger Klipper](https://github.com/DangerKlippers/danger-klipper) - fork of Klipper with some [default](https://dangerklipper.io/Danger_Features.html) changes for more advanced users
 
 #### Mainboards <sup>(slowly adding some configs)</sup>
 - [Fysect Cheetah V3](https://github.com/FYSETC/Cheetah_V3.0)
@@ -74,7 +80,7 @@ Manuals, Guides, and where to Buy
 - [M4P](https://github.com/bigtreetech/docs/blob/master/docs/M4P.md)
     - [Voron 0](https://github.com/VoronDesign/Voron-0/blob/Voron0.2r1/Firmware/bigtreetech-manta-m4p.cfg)
 - [M5P](https://github.com/bigtreetech/docs/blob/master/docs/M5P.md)
-- [M8P](https://github.com/bigtreetech/docs/blob/master/docs/M8P.md)
+- [M8P](https://github.com/bigtreetech/docs/blob/master/docs/M8P.md) - [Amazon](https://amzn.to/42NgtOp)
     - [Voron Trident](https://github.com/VoronDesign/Voron-Trident/blob/main/Firmware/M8P/Trident_M8P_config.cfg). [Voron 2.4](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/firmware/klipper_configurations/M8P), [Salad Fork](https://github.com/PrintersForAnts/Salad_Fork/blob/master/config/printer.cfg-m8p_with_ebb36_sample.cfg)
 - [Mellow Fly Gemini V3](https://github.com/Mellow-3D/Fly-Gemini-V3)
     - [Voron 0](https://github.com/VoronDesign/Voron-0/blob/Voron0.2r1/Firmware/mellow-fly-gemini-v3.cfg)
@@ -86,18 +92,18 @@ Manuals, Guides, and where to Buy
 - [Octopus MAZX EZ](https://github.com/bigtreetech/docs/blob/master/docs/Octopus%20MAX%20EZ.md)
 - [Octopus](https://github.com/bigtreetech/docs/blob/master/docs/Octopus.md)
     - [Voron Trident](https://github.com/VoronDesign/Voron-Trident/blob/main/Firmware/Octopus/Trident_Octopus_Config.cfg), [Voron 2.4](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/firmware/klipper_configurations/Octopus), [Micron](https://github.com/PrintersForAnts/Micron/blob/main/Firmware/Config/Octopus-V1-Printer.cfg)
-- [SKR V1.3/V1.4](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3)
+- [SKR V1.3/V1.4](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3) - [Amazon](https://amzn.to/3JfU5Xi)
     - Voron 2.4 [1.3](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/firmware/klipper_configurations/SKR_1.3)/[1.4](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/firmware/klipper_configurations/SKR_1.4), [Voron Legacy SKR V1.3](https://github.com/VoronDesign/Voron-Legacy/blob/main/Firmware/skr_v1.3_config.cfg)
 - [SKR 3](https://github.com/bigtreetech/docs/blob/master/docs/SKR%203.md)
     - [Voron 0](https://github.com/VoronDesign/Voron-0/blob/Voron0.2r1/Firmware/bigtreetech-skr-3-ez.cfg), [Rook](https://github.com/rolohaun/Rook/blob/main/Klipper%20Config/SKR%203/printer.cfg)
-- [SKR Mini E3](https://github.com/bigtreetech/docs/blob/master/docs/SKR%20MINI%20E3.md) - Check board cersion v2/v3
+- [SKR Mini E3](https://github.com/bigtreetech/docs/blob/master/docs/SKR%20MINI%20E3.md), [Amazon](https://amzn.to/4op2fLO)- Check board cersion v2/v3
     - [Voron 0](https://github.com/VoronDesign/Voron-0/blob/Voron0.2r1/Firmware/bigtreetech-skr-mini-e3-v2.0.cfg), [Voron Switchwire](https://github.com/VoronDesign/Voron-Switchwire/blob/master/Firmware/skr_mini_e3_v2_config.cfg), [Rook](https://github.com/rolohaun/Rook/tree/main/Klipper%20Config/SKR%20Mini%20E3%20v2)
 
 #### Probes
 - [Beacon](https://docs.beacon3d.com/) Probe - [Beacon Store](https://beacon3d.com/store/)
 - [BLTouch](https://www.antclabs.com/bltouch) - they sell officially on [Amazon](https://amzn.to/3vC5ZDW) and Ebay
+- [BTT Eddy](https://github.com/bigtreetech/Eddy) - BTT eddy current probe
 - [Cartographer](https://docs.cartographer3d.com/)
-- [Eddy](https://github.com/bigtreetech/Eddy) - [Amazon](https://amzn.to/3BPVKyE)
 - [Euclid Probe](https://github.com/nionio6915/Euclid_Probe)
 - [Klicky-Probe](https://github.com/jlas1/Klicky-Probe) - dockable probe
 - ["Tap"](https://github.com/dtjager/3D-Printing-Resources/blob/main/docs/mods.md#tap) Probe Variants
@@ -125,7 +131,7 @@ Manuals, Guides, and where to Buy
 - [Pinout Diagram](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) - GPIO can be used with Klipper
 - Where to buy - Stock can be hard to find, check [rpilocator](https://rpilocator.com/), [Microcenter](https://www.microcenter.com/search/search_results.aspx?Ntk=all&sortby=match&N=4294910344+4294819333+4294818256&myStore=true), or [Amazon](https://amzn.to/4cujmH0)
 - Alternatives
-    - [BTT-Pi](https://github.com/bigtreetech/BTT-Pi)
+    - [BTT-Pi](https://github.com/bigtreetech/BTT-Pi) - [Amazon](https://amzn.to/47erpG7)
     - [Orange Pi](https://amzn.to/3TK4X0S) - many variants to choose from
 - Helpful Programs
     - [Balena Etcher](https://etcher.balena.io/) - flash OS images to USB/SD, alternative to Raspi Imager
@@ -135,12 +141,18 @@ Manuals, Guides, and where to Buy
     - [Notepad++](https://notepad-plus-plus.org) - similar to notepad, more powerful and has plugins for many filetypes
     - [Raspi Imager](https://www.raspberrypi.com/software/) - easy creation of SD cards for raspi
     - [Putty](https://www.putty.org) - ssh client
-    - [Visual Studio Code](https://code.visualstudio.com) - edit code and files, ssh client, the do-everything tool. 
+    - [Visual Studio Code](https://code.visualstudio.com) - edit code and files, ssh client, the do-everything tool.
+ 
+#### Slicers
+- Cura
+- Prusaslicer
+- Orcaslicer
+- Bambu Studio
+- Slic3r
 
 #### Toolhead Boards
 - [Esoterical's CANBUS Guide](https://canbus.esoterical.online/) - Great guide on how canbus works and setup, many examples
 - [EBB 2209 CAN RP2040](https://github.com/bigtreetech/docs/blob/master/docs/EBB%202209%20CAN%20RP2040.md) - [Amazon](https://amzn.to/3Q1HCa3) - [Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20SB2209%20CAN%20(RP2040)/sample-bigtreetech-ebb-sb-rp2040-canbus-v1.0.cfg)
-- [EBB 2209 USB](https://github.com/bigtreetech/EBB/tree/master/EBB_SB2209_USB) - usb version of 2209 CANBUS
 - [EBB 2240 2209 CAN](https://github.com/bigtreetech/docs/blob/master/docs/EBB%202240%202209%20CAN.md) - [Amazon](https://amzn.to/3vB6BJZ) - [Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20SB2240_2209%20CAN/sample-bigtreetech-ebb-sb-canbus-v1.0.cfg)
 - [EBB 36 CAN](https://github.com/bigtreetech/docs/blob/master/docs/EBB%2036%20CAN.md) - [Amazon](https://amzn.to/3TCk8Ji) - [V1.0 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.0%20(STM32F072)/sample-bigtreetech-ebb-canbus-v1.0.cfg) - [V1.1 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.1.cfg) - [V1.2 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.2.cfg)
 - [EBB 42 CAN](https://github.com/bigtreetech/docs/blob/master/docs/EBB%2042%20CAN.md) - [Amazon](https://amzn.to/3PFFAvY) - [V1.0 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.0%20(STM32F072)/sample-bigtreetech-ebb-canbus-v1.0.cfg) - [V1.1 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.1.cfg) - [V1.2 Config](https://github.com/bigtreetech/EBB/blob/master/EBB%20CAN%20V1.1%20(STM32G0B1)/sample-bigtreetech-ebb-canbus-v1.2.cfg)
