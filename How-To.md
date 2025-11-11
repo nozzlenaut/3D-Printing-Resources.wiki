@@ -22,7 +22,7 @@ How To's (updates pending)
 - [Klipper-Backup](https://staubgeborener.github.io/klipper-backup/) - backup your printer config to a repo. Helpful if you need to go back to a working state.
 - Klipper [KAMP](https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging) - Klipper Adaptive Meshing Purging, bed mesh of only where printed parts will be.
 - Install [Klipper](https://www.obico.io/blog/install-klipper-ender-3/) on a non-klipper printer - Ender 3 in this guide, basics will be the same
-- Use [WLED](https://kno.wled.ge/) within Klipper - [Tutorial 1](https://github.com/dtjager/3D-Printing-Resources/blob/main/misc%20pages/WLED.md), [Tutorial 2](https://github.com/Gliptopolis/WLED_Klipper)
+- Use [WLED](https://kno.wled.ge/) within Klipper - [Tutorial 1](https://github.com/nozzlenaut/3D-Printing-Resources/blob/main/misc%20pages/WLED.md), [Tutorial 2](https://github.com/Gliptopolis/WLED_Klipper)
 - Use [Moonraker Timelapse](https://github.com/mainsail-crew/moonraker-timelapse) to get timelapse footage of prints using a camera connected to your printer
 - Use Raspberry Pi GPIO with [Klipper](https://www.klipper3d.org/RPi_microcontroller.html)
 
