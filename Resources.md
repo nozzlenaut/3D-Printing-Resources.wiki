@@ -71,6 +71,14 @@ Manuals, Guides, and Where to Buy
 - Moonraker [Docs](https://moonraker.readthedocs.io/en/latest/)
 - [RatOS](https://os.ratrig.com/docs/introduction/)
 
+#### Klipper/Printer Addons
+- [KlipperScreen](https://github.com/jordanruthe/KlipperScreen) - Display for klipper and printer control
+- [Klipper-Backup](https://github.com/staubgeborener/klipper-backup) -  manual or automated GitHub backups
+- [Moonraker-Telegram-Bot](https://github.com/nlef/moonraker-telegram-bot) - Notifications / Print control
+- [PrettyGCode](https://github.com/Kragrathea/pgcode) - WebGL based GCode preview and simulator
+- [Spoolman](https://github.com/Donkie/Spoolman) - Keep track of your inventory of 3D-printer filament spools
+- [Tailscale](https://tailscale.com/) - easy vpn setup to connect to your printer from anywhere
+
 #### Mainboards <sup>(slowly adding some configs)</sup>
 - [Fysect Cheetah V3](https://github.com/FYSETC/Cheetah_V3.0)
     - [Voron 0](https://github.com/VoronDesign/Voron-0/blob/Voron0.2r1/Firmware/fysetc-cheetah-v3.0.cfg)
