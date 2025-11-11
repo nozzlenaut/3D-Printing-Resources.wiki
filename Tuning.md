@@ -1,4 +1,4 @@
-Title: Tuning Your Printer
+Tuning Your Printer
 ---
 - [Bed Leveling](https://www.klipper3d.org/Bed_Level.html), 
 - [Ellis' Print Tuning guide](https://ellis3dp.com/Print-Tuning-Guide/) - Printer tuning, calibration, troubleshoot, macros, 
