@@ -39,6 +39,8 @@ Title: Manuals, Guides, and where to Buy
 
 #### General / Wiki's
 - [BTT Wiki](bttwiki.com) - website does not always work, their [docs](https://github.com/bigtreetech/docs/tree/master/docs) repo has the same contents
+- [Bambu Lab](https://bambulab.com/en-us/support) - support, tutorials, manuals, error code lookup
+- [Creality Wiki](https://wiki.creality.com/en/home) - printer manuals, guides and troubleshooting
 - LDO [Wiki](https://docs.ldomotors.com/) - documentation for LDO kits and parts, no github links for the wiki pages
 - [Prusa](https://forum.prusa3d.com/?language=en&_gl=1%2A1p5jiaf%2A_ga%2AMTA4NjkzNDY1OC4xNjkwMzAzOTcx%2A_ga_3HK7B7RT5V%2AMTcxMjY3MzA0Ni4xNTYuMC4xNzEyNjczMDQ2LjYwLjAuMA..) Forum
 - Ratos [Config](https://github.com/Rat-OS/RatOS-configuration) examples
