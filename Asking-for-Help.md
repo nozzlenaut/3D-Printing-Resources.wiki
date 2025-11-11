@@ -1,7 +1,8 @@
+---
 Asking for Help
 ---
-For now, I have not included (or tried not to) any links to discord, twitter or facebook groups etc. I have tried to keep links to resources to github, manufacturer documentation, or webpages in the hopes that they will be mostly static or at least updated with the most recent information.
+I’ve tried to avoid linking to Discords, Facebook groups, or social media pages here — instead, I’ve stuck to GitHubs, official docs, and manufacturer sites since they’re more reliable and tend to stay up to date.
 
-If you are having trouble and genuinely cannot resolve it, most of those places have people with an incredible amount of experience who know what they are doing. There is a discord, twitter or facebook group for everything. Find one and ask. If you present your problem, and what you have attempted so far to remedy it, you will generally receive help without issue.
+That said, if you’re stuck and can’t figure something out, there’s a community out there for pretty much every printer, mod, and setup imaginable. Jump into a Discord or Facebook group for your machine and ask for help. Just be clear about what’s going wrong and what you’ve already tried — most folks are super helpful if you show you’ve put in some effort.
 
 ![Asking for Help](https://raw.githubusercontent.com/dtjager/3D-Printing-Resources/main/docs/images/z8rtq0q252541.jpg)
