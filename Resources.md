@@ -1,5 +1,5 @@
 ---
-Title: Manuals, Guides, and Where to Buy
+Manuals, Guides, and Where to Buy
 ---
 
 #### CAD
