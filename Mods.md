@@ -1,5 +1,5 @@
 ---
-Title: Some Printer Mods
+Some Printer Mods
 ---
 
 #### Alternative Displays
